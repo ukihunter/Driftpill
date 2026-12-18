@@ -35,7 +35,7 @@ You need Windows 10 or 11 and the Rust toolchain for MSVC (https://rustup.rs). S
 cargo build --release
 ```
 
-The exe is at `target\release\dynamic_island.exe`. It is a single file with no console window. To start it with Windows, press `Win + R`, type `shell:startup`, and put a shortcut to the exe in that folder.
+The exe is at `target\release\Driftpill.exe`. It is a single file with no console window. To start it with Windows, press `Win + R`, type `shell:startup`, and put a shortcut to the exe in that folder.
 
 ## How it works
 
@@ -78,4 +78,4 @@ All sizes and colors are in `main.rs`:
 
 - `main.rs`: the whole application.
 - `Cargo.toml`: dependencies and release build settings.
-- `%APPDATA%\dynamic_island_blocked.txt`: created at runtime; lists the apps you turned off.
+- `%APPDATA%\Driftpill_blocked.txt`: created at runtime; lists the apps you turned off.
